@@ -10,6 +10,6 @@
   },
   "vars": {
     "DOMAIN": "https://ruangilmusyariah.my.id",
-    "GAS_URL": "GANTI_DENGAN_URL_WEB_APP_APPS_SCRIPT_UTAMA/exec"
+    "GAS_URL": "https://script.google.com/macros/s/AKfycbxv0npLR7QnktYlD2avwIrJ66MTqXS_V5MJ2SlkzNSXU--0vTe3x1iM2S0XtCgWLUWA/exec"
   }
 }
