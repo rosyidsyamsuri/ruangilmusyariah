@@ -1,0 +1,15 @@
+{
+  "name": "ruangilmusyariah-baru",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "keep_vars": true,
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "vars": {
+    "DOMAIN": "https://ruangilmusyariah.my.id",
+    "GAS_URL": "GANTI_DENGAN_URL_WEB_APP_APPS_SCRIPT_UTAMA/exec"
+  }
+}
